@@ -25,7 +25,7 @@ python3 tools/assemble.py
 mkdir -p keystore dist
 chmod 700 keystore || true
 if [ -n "$RELEASE_KEYSTORE_BASE64" ]; then
-  printf '%s' "$RELEASE_KEYSTORE_BASE64" | base64 -d > keystore/release.keystore
+  printf '%s' "$RELEASE_KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > keystore/release.keystore
   PASS="$RELEASE_KEYSTORE_PASSWORD"
   [ -n "$PASS" ] || { echo "RELEASE_KEYSTORE_PASSWORD مفقود"; exit 1; }
 elif [ -f keystore/release.keystore ] && [ -f keystore/keystore-password.txt ]; then
