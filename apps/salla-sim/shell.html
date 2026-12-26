@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>سلة</title><style>/*__CSS__*/</style></head>
+<body>
+<header><h1>🛍️ سلة <span class="ver">إصدار 1.0</span> <span class="demo-tag">تجريبي/محاكاة</span></h1>
+<div class="sub">لوحة متجر فوما FOMA — أحذية نسائية مريحة وطبية (www.fomashop.com) — طلبات تنزل واقعياً وكميات ومخازن وكل شيء · <span id="peerStatus"></span></div></header>
+<nav class="tabs">
+<button data-tab="orders" onclick="setTab('orders')">الطلبات</button>
+<button data-tab="stock" onclick="setTab('stock')">المنتجات والكميات</button>
+<button data-tab="warehouses" onclick="setTab('warehouses')">المستودعات والحركات</button>
+<button data-tab="activity" onclick="setTab('activity')">النشاط والتقارير</button>
+</nav>
+<main><div id="simbar"></div><div id="view"></div></main>
+<div id="modal"></div>
+<script>/*__ENGINE__*/</script>
+<script>/*__UI__*/</script>
+<script>window.__peerPing=function(){ if(Store.loadEvents()>0){ Store.rebuild(); render(); if(Store.activity[0]) toast(Store.activity[0].msg); } };</script>
+</body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>دعم سلة</title><style>/*__CSS__*/</style></head>
+<body>
+<header><h1>👟 دعم سلة — فوما FOMA <span class="ver">إصدار 1.0</span> <span class="demo-tag">تجريبي/محاكاة</span></h1>
+<div class="sub">نظام إدارة الاستبدالات والاسترجاع والمستودع والمخزون · <span id="peerStatus"></span></div>
+<div style="margin-top:8px;font-size:13px">دورك في الفريق:
+<select id="roleSel" onchange="role=this.value;render()">
+<option>خدمة العملاء</option><option>المستودع</option><option>المحاسبة</option><option>الإدارة</option></select>
+<button class="btn small ghost" onclick="enterLandscape()">وضع الكمبيوتر العرضي</button></div></header>
+<nav class="tabs">
+<button data-tab="exchange" onclick="setTab('exchange')">نافذة الاستبدالات</button>
+<button data-tab="return" onclick="setTab('return')">نافذة الاسترجاعات</button>
+<button data-tab="warehouse" onclick="setTab('warehouse')">لوحة المستودع والمخزون</button>
+<button data-tab="reports" onclick="setTab('reports')">التقارير</button>
+<button data-tab="settings" onclick="setTab('settings')">إعدادات سلة</button>
+</nav>
+<main><div id="simbar"></div><div id="view"></div></main>
+<div id="landscapeWrap"><div id="landscapeInner"></div></div>
+<div id="modal"></div>
+<script>/*__ENGINE__*/</script>
+<script>/*__UI__*/</script>
+<script>window.__peerPing=function(){ if(Store.loadEvents()>0){ Store.rebuild(); render(); if(Store.activity[0]) toast(Store.activity[0].msg); } };</script>
+</body></html>

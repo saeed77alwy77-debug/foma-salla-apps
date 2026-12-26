@@ -1,0 +1,7 @@
+keystore/
+*.keystore
+*.jks
+keystore-password.txt
+build/
+dist/
+*.idsig

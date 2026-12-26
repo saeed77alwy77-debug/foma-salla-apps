@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.khutuwat.sallasim" android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />
+    <!-- صلاحية توقيع: لا يصل للمزامنة إلا التطبيق الشقيق الموقّع بنفس المفتاح -->
+    <permission android:name="com.khutuwat.permission.SYNC"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="com.khutuwat.permission.SYNC" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <queries><package android:name="com.khutuwat.support" /></queries>
+    <application android:label="سلة" android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher" android:theme="@style/AppTheme"
+        android:allowBackup="true" android:supportsRtl="true" android:hardwareAccelerated="true">
+        <activity android:name=".MainActivity" android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <provider android:name=".SyncProvider" android:authorities="com.khutuwat.sallasim.provider"
+            android:exported="true"
+            android:readPermission="com.khutuwat.permission.SYNC"
+            android:writePermission="com.khutuwat.permission.SYNC" />
+    </application>
+</manifest>
